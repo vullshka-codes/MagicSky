@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://d0fwu10hlp5vp"]
+
+[ext_resource type="PackedScene" uid="uid://b0ohgwa386ykm" path="res://scenes/player.tscn" id="1_vnh1g"]
+
+[node name="MagicSky" type="Node2D" unique_id=1336991054]
+
+[node name="Player" parent="." unique_id=414180341 instance=ExtResource("1_vnh1g")]
+position = Vector2(260, 159)

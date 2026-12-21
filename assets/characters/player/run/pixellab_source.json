@@ -1,0 +1,32 @@
+{
+ "asset": "Amiga do Tommy (ruiva) - run",
+ "service": "MCP PixelLab animate_image_pixminimax",
+ "date": "2026-10-31",
+ "job_id": "91bbf1e3-d874-4ddb-a2f6-11bec20ade8c",
+ "asset_id": "62e66790-f2f0-5e37-b1c5-b7435f07e439",
+ "cost_generations": 1,
+ "input": "assets/characters/amiga_tommy/opcao_ruiva/amiga_ruiva_idle.png (32x32) colado em tela transparente 68x64 em (18,16), enviado via get_upload_url (upload:faec9580-e741-412f-8b37-35cf6e3cbe57)",
+ "params": {
+  "frame_count": 8,
+  "view": "side",
+  "direction": "east",
+  "no_background": true,
+  "subject_description": "a small pixel art girl with a long orange ginger ponytail, freckles, teal green t-shirt with a yellow print, yellow shorts and white sneakers",
+  "initial_pose": "standing idle facing right with arms relaxed at her sides",
+  "description": "fast running cycle in place to the right: her body leans forward, legs take long quick strides, arms pump bent at the elbows, her ponytail streams behind her, but she stays in the center of the frame without moving across it, keeps facing right, and the cycle loops seamlessly"
+ },
+ "source_frames": "source/frame_0..8.png sem retoque; frame_0 é o input devolvido",
+ "sheet": {
+  "file": "run_sheet.png",
+  "size": "544x64",
+  "frames": "8 quadros 68x64 (source 1..8), 1 linha, sem retoque/reescala",
+  "suggested_fps": 12,
+  "equivalente_tommy": "run",
+  "order": [
+   "0 transição do idle",
+   "1-7 corrida inclinada, rabo de cavalo ao vento"
+  ]
+ },
+ "review": "Bom. Quadro 0 ainda é transição do idle: para o loop, usar 1-7.",
+ "preview": "docs/previews/amiga_tommy/run.gif (x4, fundo cinza só na prévia)"
+}

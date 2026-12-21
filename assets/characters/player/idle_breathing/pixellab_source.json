@@ -1,0 +1,32 @@
+{
+ "asset": "Amiga do Tommy (ruiva) - idle_breathing",
+ "service": "MCP PixelLab animate_image_pixminimax",
+ "date": "2026-10-31",
+ "job_id": "509c4ce9-e9ea-4f6c-ad26-b4c00212862f",
+ "asset_id": "2cdecffb-f770-52d5-80a0-39080b3e0b02",
+ "cost_generations": 1,
+ "input": "assets/characters/amiga_tommy/opcao_ruiva/amiga_ruiva_idle.png (32x32) colado em tela transparente 68x64 em (18,16), enviado via get_upload_url (upload:faec9580-e741-412f-8b37-35cf6e3cbe57); último quadro fixado = mesmo idle",
+ "params": {
+  "frame_count": 8,
+  "view": "side",
+  "direction": "east",
+  "no_background": true,
+  "subject_description": "a small pixel art girl with a long orange ginger ponytail, freckles, teal green t-shirt with a yellow print, yellow shorts and white sneakers",
+  "initial_pose": "standing idle facing right with arms relaxed at her sides",
+  "description": "very subtle idle breathing loop: only her chest and shoulders rise and fall by about one pixel, her ponytail sways gently, her head stays at the same height and keeps looking right, her body does not stretch or get taller, arms hang relaxed, feet stay planted"
+ },
+ "source_frames": "source/frame_0..8.png sem retoque; frame_0 é o input devolvido",
+ "sheet": {
+  "file": "idle_breathing_sheet.png",
+  "size": "544x64",
+  "frames": "8 quadros 68x64 (source 1..8), 1 linha, sem retoque/reescala",
+  "suggested_fps": 6,
+  "equivalente_tommy": "idle",
+  "order": [
+   "0-4 inspira, sobe até 3px",
+   "5-7 expira e volta ao idle"
+  ]
+ },
+ "review": "Loop fecha (último quadro = idle). Sobe 3px no pico, como os outros idles respirando.",
+ "preview": "docs/previews/amiga_tommy/idle_breathing.gif (x4, fundo cinza só na prévia)"
+}

@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="MagicSky_games"
+run/main_scene="uid://d0fwu10hlp5vp"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 

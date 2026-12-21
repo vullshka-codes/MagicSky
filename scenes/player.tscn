@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b0ohgwa386ykm"]
+
+[ext_resource type="Texture2D" uid="uid://0rtdyln8g0mi" path="res://assets/characters/player/idle_breathing/idle_breathing_sheet.png" id="1_3vyb7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g3vt"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(0, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qlvt1"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(68, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aj3q5"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(136, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xos0h"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(204, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nbdle"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(272, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10tax"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(340, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gym2v"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(408, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhsn2"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(476, 0, 68, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tlsqm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2g3vt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qlvt1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aj3q5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xos0h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nbdle")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10tax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gym2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhsn2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3vyb7"]
+radius = 41.03
+height = 120.86
+
+[node name="Player" type="CharacterBody2D" unique_id=414180341]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=455609113]
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_tlsqm")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.10338056
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1195674760]
+shape = SubResource("CapsuleShape2D_3vyb7")
