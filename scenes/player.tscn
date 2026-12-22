@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b0ohgwa386ykm"]
 
 [ext_resource type="Texture2D" uid="uid://0rtdyln8g0mi" path="res://assets/characters/player/idle_breathing/idle_breathing_sheet.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://doastkhsbtfw0" path="res://script/player.gd" id="1_g2els"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2g3vt"]
 atlas = ExtResource("1_3vyb7")
@@ -71,6 +72,7 @@ radius = 41.03
 height = 120.86
 
 [node name="Player" type="CharacterBody2D" unique_id=414180341]
+script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=455609113]
 scale = Vector2(4, 4)
